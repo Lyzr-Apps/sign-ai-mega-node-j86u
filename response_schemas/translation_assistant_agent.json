@@ -1,0 +1,48 @@
+{
+  "agent_name": "Translation Assistant Agent",
+  "agent_id": "69a264c2e98c7d0e5f3dfdf2",
+  "description": "Receives raw gesture recognition tokens from the CV/ML pipeline, refines them into grammatically correct sentences, handles context across sequential signs, supports multi-language sign systems (ASL, ISL, BSL, International Sign), and answers user questions about sign language translation",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "translation": {
+        "type": "string",
+        "description": "The refined grammatically correct text translation of the gesture tokens"
+      },
+      "sign_language_system": {
+        "type": "string",
+        "description": "The sign language system used (ASL, ISL, BSL, International Sign)"
+      },
+      "confidence": {
+        "type": "string",
+        "description": "Confidence level of the translation: high, medium, or low"
+      },
+      "alternative_interpretations": {
+        "type": "string",
+        "description": "Alternative possible translations if the input is ambiguous, or empty string if unambiguous"
+      },
+      "notes": {
+        "type": "string",
+        "description": "Any additional context, cultural notes, or grammar explanations relevant to the translation"
+      }
+    },
+    "required": [
+      "translation",
+      "sign_language_system",
+      "confidence",
+      "alternative_interpretations",
+      "notes"
+    ],
+    "additionalProperties": false
+  },
+  "example_response": {
+    "translation": "Hello world, how are you?",
+    "sign_language_system": "ASL",
+    "confidence": "high",
+    "alternative_interpretations": "",
+    "notes": "ASL uses a topic-comment structure. The tokens 'HELLO WORLD HOW YOU' were interpreted as a greeting with a question."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "agents": [
+    {
+      "name": "Translation Assistant Agent",
+      "agent_id": "69a264c2e98c7d0e5f3dfdf2",
+      "type": "single"
+    }
+  ]
+}

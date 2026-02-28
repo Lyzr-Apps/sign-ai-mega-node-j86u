@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Gesture Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "translation_agent",
+      "type": "Agent",
+      "label": "Translation Assistant Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Translated Text",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "translation_agent"
+    },
+    {
+      "source": "translation_agent",
+      "target": "output_node"
+    }
+  ]
+}
